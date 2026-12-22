@@ -1,0 +1,29 @@
+{
+  "name": "qbo-ol222-encoding-fixer",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to diagnose and repair QuickBooks Desktop OL-222 / OL-221 import errors in .QBO and .OFX files: unescaped ampersands, non-ASCII smart quotes, invalid INTU.BID, and malformed DTPOSTED dates.",
+  "type": "module",
+  "bin": {
+    "qbo-ol222-encoding-fixer": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "qbo",
+    "quickbooks",
+    "ol-222",
+    "ol-221",
+    "ofx",
+    "accounting",
+    "bookkeeping",
+    "fixer",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/fix-quickbooks-ol-222-error",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
